@@ -1,0 +1,18 @@
+{
+    "kalshi_api_key": "e927f865-098c-4f37-820b-45583e311f6b",
+    "pem_path": "ay9JCiBSmHbABlk8HJeb+UxjG9PGkjG6Ah4Mf2bXlSGJInNbzpJdKU1IFJPJ2aeSjoholI9QfXJeXecbNVasYQ==",
+    "kelly_fraction": "Full (100%)",
+    "min_bal": "5",
+    "max_bal": "",
+    "tp": "1000",
+    "sl": "1000",
+    "estimation_method": "Logonormal",
+    "market_wait_time": "3",
+    "edge_minimum": "0.08",
+    "machine_interval": "5",
+    "extension_a": false,
+    "extension_b": false,
+    "extension_c": false,
+    "extension_d": false,
+    "extension_e": false
+}
